@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Website Portfolio cá nhân">
+    <title>Portfolio cá nhân</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. HEADER -->
+    <header>
+        <h1>Portfolio</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Trang chủ</a></li>
+                <li><a href="#about">Giới thiệu</a></li>
+                <li><a href="#skills">Kỹ năng</a></li>
+                <li><a href="#projects">Dự án</a></li>
+                <li><a href="#education">Học vấn</a></li>
+                <li><a href="#contact">Liên hệ</a></li>
+            </ul>
+        </nav>
+
+        <a href="cv.pdf" download>Tải CV</a>
+
+        <button id="menu-toggle" aria-expanded="false">Menu</button>
+        <button id="theme-toggle">Giao diện sáng</button>
+    </header>
+
+    <main>
+
+        <!-- 2. TRANG CHỦ -->
+        <section id="home">
+            <div>
+                <h2>Xin chào, tôi là</h2>
+                <h1>Đặng Nguyễn Phúc Hưng</h1>
+                <h3>Sinh viên Công nghệ thông tin</h3>
+
+                <p>
+                    Tôi là sinh viên Công nghệ thông tin có niềm đam mê
+                    với lập trình và phát triển website. Tôi đang từng bước
+                    học tập, rèn luyện kỹ năng và xây dựng những sản phẩm
+                    cá nhân để phát triển bản thân.
+                </p>
+
+                <a href="#projects">Xem dự án</a>
+                <a href="#contact">Liên hệ</a>
+            </div>
+
+           <img src="assets/anhthe.jpg" alt="Ảnh thẻ của Phúc Hưng">
+        </section>
+
+        <!-- 3. GIỚI THIỆU -->
+        <section id="about">
+            <h2>Giới thiệu bản thân</h2>
+
+            <p>
+                Tôi là sinh viên ngành Công nghệ thông tin, có sự quan tâm
+                đến lập trình, thiết kế website và công nghệ phần mềm.
+                Trong quá trình học, tôi luôn cố gắng tiếp cận kiến thức mới,
+                thực hành qua các bài tập và dự án để nâng cao kỹ năng.
+                Tôi yêu thích việc tìm hiểu cách một website được xây dựng,
+                từ cấu trúc HTML, giao diện CSS đến cách JavaScript xử lý
+                các tương tác. Tôi có tinh thần học hỏi, sự kiên trì và
+                chủ động khi gặp vấn đề. Tôi mong muốn từng bước hoàn thiện
+                kiến thức nền tảng, tích lũy kinh nghiệm thực tế và phát triển
+                theo hướng Frontend Developer trong tương lai.
+            </p>
+
+            <article>
+                <h3>Thông tin cá nhân</h3>
+                <p>Họ tên: Đặng Nguyễn Phúc Hưng</p>
+                <p>Ngành học: Công nghệ thông tin</p>
+                <p>Trường: Đại học Sư phạm Kỹ thuật - Đại học Đà Nẵng</p>
+                <p>Thời gian học: 2024 - 2028</p>
+            </article>
+
+            <article>
+                <h3>Điểm mạnh</h3>
+                <ul>
+                    <li>Tinh thần học hỏi</li>
+                    <li>Khả năng làm việc nhóm</li>
+                    <li>Kiên trì giải quyết vấn đề</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Mục tiêu nghề nghiệp</h3>
+                <p>
+                    Hoàn thiện kỹ năng HTML, CSS, JavaScript, xây dựng
+                    các website thực tế và tìm kiếm cơ hội thực tập
+                    Frontend Developer.
+                </p>
+            </article>
+
+            <a href="cv.pdf" download>Tải CV của tôi</a>
+        </section>
+
+<!-- 4. KỸ NĂNG -->
+<section id="skills">
+    <h2>Kỹ năng của tôi</h2>
+
+    <p class="skills-intro">
+        Trong quá trình học tập và thực hiện các dự án cá nhân,
+        tôi đã tích lũy được một số kỹ năng chuyên môn và kỹ năng
+        bổ trợ. Dưới đây là những kỹ năng tôi đang rèn luyện và
+        phát triển.
+    </p>
+
+    <!-- NHÓM 1: KỸ NĂNG CHUYÊN MÔN -->
+    <div class="skill-group">
+
+        <h3 class="skill-group-title">
+            <span>01.</span> Kỹ năng chuyên môn
+        </h3>
+
+        <div class="skill-list">
+
+            <article class="skill-card">
+                <div class="skill-info">
+                    <h4>HTML5</h4>
+                    <span>80% - Tự đánh giá</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="--level: 80%"></div>
+                </div>
+                <p>
+                    Có khả năng xây dựng cấu trúc trang web,
+                    sử dụng các thẻ HTML5 và tổ chức nội dung hợp lý.
+                </p>
+            </article>
+
+            <article class="skill-card">
+                <div class="skill-info">
+                    <h4>CSS3</h4>
+                    <span>75% - Tự đánh giá</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="--level: 75%"></div>
+                </div>
+                <p>
+                    Biết thiết kế giao diện, sử dụng Flexbox,
+                    Grid, màu sắc và Responsive cho nhiều kích thước màn hình.
+                </p>
+            </article>
+
+            <article class="skill-card">
+                <div class="skill-info">
+                    <h4>JavaScript</h4>
+                    <span>55% - Tự đánh giá</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="--level: 55%"></div>
+                </div>
+                <p>
+                    Nắm được kiến thức cơ bản, biết xử lý sự kiện,
+                    kiểm tra biểu mẫu và tạo tương tác cho website.
+                </p>
+            </article>
+
+            <article class="skill-card">
+                <div class="skill-info">
+                    <h4>C / C++</h4>
+                    <span>70% - Tự đánh giá</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="--level: 70%"></div>
+                </div>
+                <p>
+                    Có kiến thức về biến, hàm, mảng, con trỏ,
+                    cấu trúc dữ liệu và giải quyết bài tập lập trình.
+                </p>
+            </article>
+
+            <article class="skill-card">
+                <div class="skill-info">
+                    <h4>Git & GitHub</h4>
+                    <span>50% - Tự đánh giá</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="--level: 50%"></div>
+                </div>
+                <p>
+                    Đang tìm hiểu cách quản lý mã nguồn,
+                    lưu trữ dự án và sử dụng các thao tác Git cơ bản.
+                </p>
+            </article>
+
+        </div>
+    </div>
+
+    <!-- NHÓM 2: KỸ NĂNG BỔ TRỢ -->
+    <div class="skill-group">
+
+        <h3 class="skill-group-title">
+            <span>02.</span> Kỹ năng bổ trợ
+        </h3>
+
+        <div class="skill-list">
+
+            <article class="skill-card">
+                <div class="skill-info">
+                    <h4>Làm việc nhóm</h4>
+                    <span>80% - Tự đánh giá</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="--level: 80%"></div>
+                </div>
+                <p>
+                    Có khả năng trao đổi ý tưởng, phối hợp với
+                    các thành viên và cùng hoàn thành nhiệm vụ.
+                </p>
+            </article>
+
+            <article class="skill-card">
+                <div class="skill-info">
+                    <h4>Thuyết trình</h4>
+                    <span>70% - Tự đánh giá</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="--level: 70%"></div>
+                </div>
+                <p>
+                    Có thể trình bày nội dung học tập,
+                    giới thiệu sản phẩm và báo cáo kết quả dự án.
+                </p>
+            </article>
+
+            <article class="skill-card">
+                <div class="skill-info">
+                    <h4>Quản lý thời gian</h4>
+                    <span>75% - Tự đánh giá</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="--level: 75%"></div>
+                </div>
+                <p>
+                    Biết sắp xếp công việc, phân chia thời gian
+                    học tập và hoàn thành nhiệm vụ đúng hạn.
+                </p>
+            </article>
+
+            <article class="skill-card">
+                <div class="skill-info">
+                    <h4>Tự học và giải quyết vấn đề</h4>
+                    <span>85% - Tự đánh giá</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="--level: 85%"></div>
+                </div>
+                <p>
+                    Chủ động tìm kiếm tài liệu, nghiên cứu kiến thức mới,
+                    thực hành và tìm cách khắc phục lỗi trong quá trình lập trình.
+                </p>
+            </article>
+
+        </div>
+    </div>
+
+    <p class="skills-note">
+        Lưu ý: Các tỷ lệ phần trăm trên là mức độ tự đánh giá
+        của cá nhân, không phải kết quả kiểm tra hay chứng chỉ chuyên môn.
+    </p>
+
+</section>
+
+            
+
+<!-- 5. DỰ ÁN -->
+<section id="projects">
+    <h2>Dự án cá nhân</h2>
+
+    <div id="project-filter">
+        <button class="active" data-filter="all">Tất cả</button>
+        <button data-filter="website">Website</button>
+        <button data-filter="design">Thiết kế giao diện</button>
+    </div>
+
+   
+<!-- DỰ ÁN 1 -->
+<article class="project-card" data-category="website">
+    <img src="assets/anh1.png" alt="Website bán đồ điện tử">
+
+    <h3>Website Bán Đồ Điện Tử</h3>
+
+    <p>
+        Xây dựng website kinh doanh đồ điện tử, giúp khách hàng
+        dễ dàng xem thông tin và lựa chọn các sản phẩm công nghệ.
+    </p>
+
+    <p>Công nghệ: HTML, CSS, JavaScript</p>
+
+    <a href="https://github.com/hungdang220707-rgb/TKW"
+       target="_blank" rel="noopener noreferrer">
+        Mã nguồn GitHub
+    </a>
+
+    <button class="project-detail" data-project="project1">
+        Xem chi tiết
+    </button>
+</article>
+
+
+   
+<!-- DỰ ÁN 2 -->
+<article class="project-card" data-category="website">
+    <img src="assets/anh2.png" alt="Website FLOW AI">
+
+    <h3>Website FLOW AI</h3>
+
+    <p>
+        Xây dựng website FLOW AI với giao diện hiện đại,
+        hỗ trợ người dùng tiếp cận và trải nghiệm các công cụ
+        trí tuệ nhân tạo một cách thuận tiện.
+    </p>
+
+    <p>Công nghệ: HTML, CSS, JavaScript</p>
+
+    <a href="https://github.com/hungdang220707-rgb/TKW2"
+       target="_blank" rel="noopener noreferrer">
+        Mã nguồn GitHub
+    </a>
+
+    <button class="project-detail" data-project="project2">
+        Xem chi tiết
+    </button>
+</article>
+
+
+  
+<!-- DỰ ÁN 3 -->
+<article class="project-card" data-category="design">
+    <img src="assets/anh3.png" alt="Giao diện website bán phụ kiện máy tính">
+
+    <h3>Thiết kế giao diện Website Bán Phụ Kiện Máy Tính</h3>
+
+    <p>
+        Thiết kế giao diện website kinh doanh phụ kiện máy tính,
+        giúp người dùng dễ dàng xem, tìm kiếm và lựa chọn các sản phẩm
+        như bàn phím, chuột, tai nghe và linh kiện máy tính.
+    </p>
+
+    <p>Công nghệ: HTML, CSS</p>
+
+    <a href="https://github.com/hungdang220707-rgb/TKW3"
+       target="_blank" rel="noopener noreferrer">
+        Mã nguồn GitHub
+    </a>
+
+    <button class="project-detail" data-project="project3">
+        Xem chi tiết
+    </button>
+</article>
+
+
+    <!-- MODAL CHI TIẾT -->
+    <div id="project-modal">
+        <div>
+            <button id="modal-close">Đóng ✕</button>
+
+            <h2 id="modal-title">Tên dự án</h2>
+
+            <p id="modal-problem"></p>
+            <p id="modal-features"></p>
+            <p id="modal-role"></p>
+            <p id="modal-difficulty"></p>
+            <p id="modal-result"></p>
+        </div>
+    </div>
+</section>
+
+
+       
+<!-- 6. HỌC VẤN VÀ HOẠT ĐỘNG -->
+<section id="education">
+    <h2>Học vấn & Hoạt động</h2>
+
+    <!-- Học vấn -->
+    <article>
+        <h3>2026 - Hiện tại</h3>
+        <h4>Đại học Sư phạm Kỹ thuật - Đại học Đà Nẵng</h4>
+        <p>
+            Theo học ngành Công nghệ thông tin, tích lũy kiến thức
+            về lập trình, thiết kế website và công nghệ phần mềm.
+        </p>
+    </article>
+
+    <!-- Hoạt động 1 -->
+    <article>
+        <h3>02/2025</h3>
+        <h4>Tham gia hiến máu nhân đạo</h4>
+        <p>
+            Tham gia hoạt động hiến máu nhân đạo, góp phần lan tỏa
+            tinh thần sẻ chia và trách nhiệm với cộng đồng.
+        </p>
+    </article>
+
+    <!-- Hoạt động 2 -->
+    <article>
+        <h3>09/2025</h3>
+        <h4>Tham gia cuộc thi vẽ tranh</h4>
+        <p>
+            Tham gia cuộc thi vẽ tranh, phát huy khả năng sáng tạo,
+            tư duy thẩm mỹ và tinh thần học hỏi.
+        </p>
+    </article>
+
+    <!-- Hoạt động 3 -->
+    <article>
+        <h3>02/2026</h3>
+        <h4>Tham gia Câu lạc bộ Tình nguyện</h4>
+        <p>
+            Tham gia các hoạt động tình nguyện, giao lưu và hỗ trợ
+            cộng đồng, rèn luyện kỹ năng làm việc nhóm và tinh thần
+            trách nhiệm.
+        </p>
+    </article>
+</section>
+
+
+        <!-- 7. LIÊN HỆ -->
+        <section id="contact">
+            <h2>Liên hệ với tôi</h2>
+
+            <p>Email: hungdang220707@gmail.com</p>
+
+            <ul>
+                <li><a href="https://github.com/">GitHub</a></li>
+                <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+            </ul>
+
+            <form id="contact-form">
+                <div>
+                    <label for="fullname">Họ và tên</label>
+                    <input type="text" id="fullname" name="fullname">
+                    <small class="error" id="fullname-error"></small>
+                </div>
+
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email">
+                    <small class="error" id="email-error"></small>
+                </div>
+
+                <div>
+                    <label for="subject">Chủ đề</label>
+                    <input type="text" id="subject" name="subject">
+                    <small class="error" id="subject-error"></small>
+                </div>
+
+                <div>
+                    <label for="message">Nội dung</label>
+                    <textarea id="message" name="message"></textarea>
+                    <small class="error" id="message-error"></small>
+                </div>
+
+                <button type="submit">Gửi liên hệ</button>
+                <p id="form-result"></p>
+            </form>
+        </section>
+
+        <!-- 8. NGUỒN -->
+        
+<section id="sources">
+    <h2>Nguồn tài nguyên tham khảo</h2>
+
+    <ul>
+        <li>
+            ChatGPT (OpenAI) – Hỗ trợ tham khảo ý tưởng,
+            giải thích và chỉnh sửa mã HTML, CSS, JavaScript.
+            <a href="https://chatgpt.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                https://chatgpt.com/
+            </a>
+        </li>
+
+        <li>
+            OpenAI – Giới thiệu ChatGPT.
+            <a href="https://openai.com/index/chatgpt/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Trang chủ OpenAI
+            </a>
+        </li>
+    </ul>
+</section>
+
+
+    </main>
+
+    <!-- FOOTER -->
+    
+<footer>
+    <p>
+        &copy; <span id="year"></span>
+        Đặng Nguyễn Phúc Hưng. All rights reserved.
+    </p>
+
+    <div class="footer-links">
+        <a href="https://github.com/hungdang220707-rgb"
+           target="_blank"
+           rel="noopener noreferrer">
+            GitHub
+        </a>
+
+        <a href="https://www.facebook.com/share/1byB9TB8hF/?mibextid=wwXIfr"
+           target="_blank"
+           rel="noopener noreferrer">
+            Facebook
+        </a>
+
+        <a href="#sources">Nguồn tài nguyên</a>
+    </div>
+
+    <button id="back-to-top" type="button">
+        ↑ Về đầu trang
+    </button>
+</footer>
+>
+
+    <script src="script.js"></script>
+</body>
+</html>
